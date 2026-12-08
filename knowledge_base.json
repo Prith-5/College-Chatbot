@@ -1,0 +1,114 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "is anyone there", "hola"
+      ],
+      "response": "🤖 Hello! I'm the Agni College chatbot. How can I assist you today?",
+      "suggestions": ["Departments", "Placements", "Admissions", "College Hours"]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "placements", "placement", "campus recruitment", "job opportunities", "recruiters",
+        "companies visiting", "placement record", "package", "salary", "placement cell", "jobs"
+      ],
+      "response": "Agni College has a dedicated Training and Placement Cell providing aptitude, technical, and soft-skills training. Top recruiters include TCS, Infosys, Wipro, Cognizant, Accenture, Capgemini, Zoho, and HCL. Visit https://act.edu.in for detailed placement records.",
+      "suggestions": ["Departments", "Admissions", "Contact Info"]
+    },
+    {
+      "tag": "bus",
+      "patterns": [
+        "bus", "bus timings", "college bus", "transport facilities", "bus routes",
+        "when does the bus leave", "travel to college", "bus departure time"
+      ],
+      "response": "Yes, the college provides extensive transport facilities with over 30 buses covering various routes. The bus departs from campus at 3:45 PM.",
+      "suggestions": ["College Hours", "Contact Info", "Hostel Facilities"]
+    },
+    {
+      "tag": "canteen",
+      "patterns": [
+        "canteen", "canteen timings", "cafeteria", "food", "mess",
+        "where can i eat", "is canteen open", "lunch timing"
+      ],
+      "response": "The college canteen is open from 8:00 AM to 5:00 PM.",
+      "suggestions": ["Hostel Facilities", "Sports Facilities", "College Hours"]
+    },
+    {
+      "tag": "college_hours",
+      "patterns": [
+        "college hours", "college timing", "working hours", "when does college start",
+        "when does college end", "college schedule", "leaves"
+      ],
+      "response": "The college working hours are from 8:30 AM to 3:30 PM.",
+      "suggestions": ["Bus Timings", "Admissions", "Departments"]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "admissions", "admission", "how to apply", "join college", "application process",
+        "when do admissions open", "admission details"
+      ],
+      "response": "Admissions for the next academic year typically open in May. For all details, please visit the official college website.",
+      "suggestions": ["Official Website", "Placements", "Contact Info"]
+    },
+    {
+      "tag": "website",
+      "patterns": [
+        "official website", "website", "college url", "official link", "site address"
+      ],
+      "response": "The official college website is https://act.edu.in",
+      "suggestions": ["Departments", "Placements", "Contact Info"]
+    },
+    {
+      "tag": "departments",
+      "patterns": [
+        "departments", "courses offered", "engineering branches", "programs available",
+        "what courses do you have", "degrees", "btech courses"
+      ],
+      "response": "Agni College offers B.E./B.Tech in AIDS, CSE, IT, ECE, EEE, Mechanical, Mechatronics, Civil, Chemical, Biomedical, and Aerospace Engineering.",
+      "suggestions": ["Placements", "Admissions", "Hostel Facilities"]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel", "hostel facilities", "accommodation", "stay on campus", "dormitory", "rooms"
+      ],
+      "response": "Yes, the college provides excellent hostel facilities for students.",
+      "suggestions": ["Canteen Timings", "Sports Facilities", "Contact Info"]
+    },
+    {
+      "tag": "sports",
+      "patterns": [
+        "sports", "sports facilities", "cricket ground", "basketball court", "games", "play"
+      ],
+      "response": "The college has excellent sports facilities, including a large cricket ground with a smaller practice one, and two basketball courts.",
+      "suggestions": ["Student Clubs", "Hostel Facilities", "Canteen Timings"]
+    },
+    {
+      "tag": "clubs",
+      "patterns": [
+        "student clubs", "clubs", "student activities", "extracurricular", "technical clubs"
+      ],
+      "response": "Yes, the college has many well-known student clubs for various technical and cultural activities.",
+      "suggestions": ["Sports Facilities", "College Fests", "Departments"]
+    },
+    {
+      "tag": "fest",
+      "patterns": [
+        "college fests", "fest", "ignite", "agni-x", "symposium", "cultural festival", "events"
+      ],
+      "response": "The main college fests are AGNI-X, the technical symposium, and IGNITE, the annual cultural festival.",
+      "suggestions": ["Student Clubs", "Departments", "Admissions"]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact info", "contact", "phone number", "email address", "enquiry", "call office"
+      ],
+      "response": "For admission enquiries, you can email admission@act.edu.in or call the office at +91 – 81221 24081.",
+      "suggestions": ["Official Website", "Placements", "Admissions"]
+    }
+  ]
+}
