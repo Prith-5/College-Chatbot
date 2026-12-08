@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Project Hub</title>
+    <!-- Importing a modern font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Updated with new Blue and Yellow color scheme */
+        :root {
+            --background-color: #004c9e; /* Darker Blue */
+            --primary-color: #ffd700;   /* Bright Yellow */
+            --container-bg: #0057b7;   /* Main Blue */
+            --text-color: #ffffff;     /* White text for contrast */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            z-index: 2;
+            padding: 40px;
+            background: rgba(0, 87, 183, 0.7); /* Semi-transparent Main Blue */
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 40px;
+            /* Updated gradient text effect with yellow */
+            background: linear-gradient(45deg, var(--primary-color), #fff);
+            -webkit-background-clip: text;
+            background-clip: text; /* Added standard property */
+            -webkit-text-fill-color: transparent;
+        }
+
+        a.tech-button {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text-color);
+            background-color: transparent;
+            border: 2px solid var(--primary-color); /* Yellow border */
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        a.tech-button:hover {
+            color: #004c9e; /* Dark blue text on hover */
+            background-color: var(--primary-color); /* Yellow background on hover */
+            box-shadow: 0 0 20px var(--primary-color); /* Yellow glow effect */
+            transform: translateY(-5px);
+        }
+        
+        a.tech-button svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Project Hub</h1>
+        <a href="/chatbot" class="tech-button">
+            <!-- SVG Icon for the chatbot -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9.5 9.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zm5 5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zm0-5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5z"/></svg>
+            <span>Launch College Chatbot</span>
+        </a>
+    </div>
+</body>
+</html>
+
